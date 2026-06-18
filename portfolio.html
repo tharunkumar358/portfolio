@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            height:100vh;
+            overflow:hidden;
+            background:#f8f9fa;
+            font-family:Arial, sans-serif;
+        }
+
+        /* Header */
+        .navbar-custom{
+            height:10vh;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .navbar-custom h1{
+            font-size:35px;
+            font-weight:bold;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:black;
+            margin-left:25px;
+            font-size:18px;
+            font-weight:500;
+        }
+
+        .nav-links a:hover{
+            color:#0dcaf0;
+        }
+
+        /* Main Section */
+        .hero{
+            height:90vh;
+            display:flex;
+            align-items:center;
+        }
+
+        .profile-img{
+            width:320px;
+            height:320px;
+            border-radius:20px;
+            object-fit:cover;
+            box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .content h1{
+            font-size:50px;
+            margin-bottom:10px;
+        }
+
+        .content h2{
+            color:#0dcaf0;
+            margin-bottom:15px;
+        }
+
+        .content p{
+            font-size:18px;
+            color:#555;
+            line-height:1.6;
+            max-width:600px;
+        }
+
+        .btn-custom{
+            margin-top:15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="container navbar-custom">
+        <h1>Portfolio</h1>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Contact</a>
+            <a href="#">Blog</a>
+            <a href="#">About</a>
+            <button class="btn btn-info ms-3">Info</button>
+        </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="container hero">
+        <div class="row align-items-center w-100">
+
+            <!-- Image -->
+            <div class="col-md-5 text-center">
+                <img src=https://imgcdn.stablediffusionweb.com/2024/11/1/b51f49a9-82a1-4659-905d-c8cd8643bade.jpg alt="Profile" class="profile-img">
+            </div>
+
+            <!-- Content -->
+            <div class="col-md-7 content">
+                <h1>Hello!</h1>
+                <h2>Soleti Tharun Kumar</h2>
+
+                <p>
+                    I am a Computer Science student passionate about
+                    programming and web development. I enjoy building
+                    responsive websites and learning modern technologies.
+                    My skills include C, Java, Python, HTML, CSS and
+                    JavaScript. I am always eager to improve my technical
+                    knowledge and create user-friendly applications.
+                </p>
+
+                <button class="btn btn-primary btn-custom">
+                    Download CV
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
